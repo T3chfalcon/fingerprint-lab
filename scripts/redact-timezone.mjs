@@ -21,7 +21,7 @@ import { readFile, writeFile } from 'node:fs/promises'
 const argv = process.argv.slice(2)
 const tzFlag = argv.indexOf('--tz')
 const tz = tzFlag >= 0 ? argv[tzFlag + 1] : Intl.DateTimeFormat().resolvedOptions().timeZone
-const files = argv.filter((a, i) => a !== '--tz' && i !== tzFlag + 1)
+const files = argv.filter((a, i) => a !== '--tz' && !(tzFlag >= 0 && i === tzFlag + 1))
 const PLACEHOLDER = '[redacted timezone]'
 
 if (!tz || !files.length) {

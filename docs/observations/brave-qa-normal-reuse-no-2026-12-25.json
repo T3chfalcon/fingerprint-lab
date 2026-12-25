@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-25T10:07:07.463Z",
+  "mode": "visible windows",
+  "window": "normal",
+  "profile": "new profile each session",
+  "page": "https://dev-pages.brave.software/fingerprinting/farbling.html",
+  "sessions": 3,
+  "acrossSessions": {
+    "WebGL Drawing": {
+      "values": [
+        "25aa12c0",
+        "a6d8fb85",
+        "9f9a17c4"
+      ],
+      "same": false
+    },
+    "WebGL Vendor and Render": {
+      "values": [
+        "74934965",
+        "74934965",
+        "74934965"
+      ],
+      "same": true
+    },
+    "WebGL2 Params": {
+      "values": [
+        "d85a46ec",
+        "7549ef72",
+        "576a25f1"
+      ],
+      "same": false
+    },
+    "User Agent": {
+      "values": [
+        "4e170901",
+        "4e170901",
+        "4e170901"
+      ],
+      "same": true
+    },
+    "Canvas": {
+      "values": [
+        "e755e7bb",
+        "d8225c18",
+        "4309232b"
+      ],
+      "same": false
+    },
+    "∟ red channel": {
+      "values": [
+        "3b036a51",
+        "70e6dd65",
+        "e3064215"
+      ],
+      "same": false
+    },
+    "∟ green channel": {
+      "values": [
+        "74ffe3a8",
+        "3532ff3e",
+        "1aa71a7b"
+      ],
+      "same": false
+    },
+    "∟ blue channel": {
+      "values": [
+        "7142493a",
+        "af817b4d",
+        "123674f3"
+      ],
+      "same": false
+    },
+    "Web Audio": {
+      "values": [
+        "0f353365",
+        "f3b0d01a",
+        "f0cbe217"
+      ],
+      "same": false
+    },
+    "Plugins": {
+      "values": [
+        "346ad824",
+        "1329f916",
+        "41123416"
+      ],
+      "same": false
+    },
+    "Hardware Concurrency": {
+      "values": [
+        "f6c913e6",
+        "f6c913e6",
+        "f6c913e6"
+      ],
+      "same": true
+    },
+    "Enumerate Devices": {
+      "values": [
+        "7c154ef2",
+        "a8b6f802",
+        "7c154ef2"
+      ],
+      "same": false
+    },
+    "Device Memory": {
+      "values": [
+        "316d7a96",
+        "f6c913e6",
+        "8fc644d0"
+      ],
+      "same": false
+    },
+    "Speech Voices": {
+      "values": [
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "same": true
+    },
+    "Fonts": {
+      "values": [
+        "611fd42e",
+        "611fd42e",
+        "611fd42e"
+      ],
+      "same": true
+    },
+    "Accept-Language": {
+      "values": [
+        "fcc3a8fe",
+        "dfccd2c1",
+        "7dd85693"
+      ],
+      "same": false
+    },
+    "navigator.languages": {
+      "values": [
+        "11b3f69e",
+        "11b3f69e",
+        "11b3f69e"
+      ],
+      "same": true
+    },
+    "Screen resolution": {
+      "values": [
+        "4ea06583",
+        "4ea06583",
+        "4ea06583"
+      ],
+      "same": true
+    },
+    "Screen resolution media query": {
+      "values": [
+        "347a2a20",
+        "cdfe02c4",
+        "1c995512"
+      ],
+      "same": false
+    },
+    "Available screen resolution": {
+      "values": [
+        "4ea06583",
+        "4ea06583",
+        "4ea06583"
+      ],
+      "same": true
+    }
+  },
+  "raw": [
+    {
+      "site": "https://dev-pages.brave.software/fingerprinting/farbling.html",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "thisPage": {
+        "WebGL Drawing": "25aa12c0",
+        "WebGL Vendor and Render": "74934965",
+        "WebGL2 Params": "d85a46ec",
+        "User Agent": "4e170901",
+        "Canvas": "e755e7bb",
+        "∟ red channel": "3b036a51",
+        "∟ green channel": "74ffe3a8",
+        "∟ blue channel": "7142493a",
+        "Web Audio": "0f353365",
+        "Plugins": "346ad824",
+        "Hardware Concurrency": "f6c913e6",
+        "Enumerate Devices": "7c154ef2",
+        "Device Memory": "316d7a96",
+        "Speech Voices": "00000000",
+        "Fonts": "611fd42e",
+        "Accept-Language": "fcc3a8fe",
+        "navigator.languages": "11b3f69e",
+        "Screen resolution": "4ea06583",
+        "Screen resolution media query": "347a2a20",
+        "Available screen resolution": "4ea06583"
+      },
+      "context": {
+        "screen": "1280x800",
+        "available": "1280x800",
+        "outer": "970x521",
+        "inner": "968x521",
+        "dpr": 2,
+        "renderer": "Google Inc. (Intel) ~ ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+      }
+    },
+    {
+      "site": "https://dev-pages.brave.software/fingerprinting/farbling.html",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "thisPage": {
+        "WebGL Drawing": "a6d8fb85",
+        "WebGL Vendor and Render": "74934965",
+        "WebGL2 Params": "7549ef72",
+        "User Agent": "4e170901",
+        "Canvas": "d8225c18",
+        "∟ red channel": "70e6dd65",
+        "∟ green channel": "3532ff3e",
+        "∟ blue channel": "af817b4d",
+        "Web Audio": "f3b0d01a",
+        "Plugins": "1329f916",
+        "Hardware Concurrency": "f6c913e6",
+        "Enumerate Devices": "a8b6f802",
+        "Device Memory": "f6c913e6",
+        "Speech Voices": "00000000",
+        "Fonts": "611fd42e",
+        "Accept-Language": "dfccd2c1",
+        "navigator.languages": "11b3f69e",
+        "Screen resolution": "4ea06583",
+        "Screen resolution media query": "cdfe02c4",
+        "Available screen resolution": "4ea06583"
+      },
+      "context": {
+        "screen": "1280x800",
+        "available": "1280x800",
+        "outer": "972x524",
+        "inner": "968x521",
+        "dpr": 2,
+        "renderer": "Google Inc. (Intel) ~ ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+      }
+    },
+    {
+      "site": "https://dev-pages.brave.software/fingerprinting/farbling.html",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "thisPage": {
+        "WebGL Drawing": "9f9a17c4",
+        "WebGL Vendor and Render": "74934965",
+        "WebGL2 Params": "576a25f1",
+        "User Agent": "4e170901",
+        "Canvas": "4309232b",
+        "∟ red channel": "e3064215",
+        "∟ green channel": "1aa71a7b",
+        "∟ blue channel": "123674f3",
+        "Web Audio": "f0cbe217",
+        "Plugins": "41123416",
+        "Hardware Concurrency": "f6c913e6",
+        "Enumerate Devices": "7c154ef2",
+        "Device Memory": "8fc644d0",
+        "Speech Voices": "00000000",
+        "Fonts": "611fd42e",
+        "Accept-Language": "7dd85693",
+        "navigator.languages": "11b3f69e",
+        "Screen resolution": "4ea06583",
+        "Screen resolution media query": "1c995512",
+        "Available screen resolution": "4ea06583"
+      },
+      "context": {
+        "screen": "1280x800",
+        "available": "1280x800",
+        "outer": "969x524",
+        "inner": "968x521",
+        "dpr": 2,
+        "renderer": "Google Inc. (Intel) ~ ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "date": "2026-12-25T09:55:26.784Z",
+  "mode": "visible windows",
+  "sites": [
+    "http://localhost:5173/",
+    "http://127.0.0.1:5173/"
+  ],
+  "sessionsPerConfig": 3,
+  "results": [
+    {
+      "config": "Firefox (default)",
+      "sessions": [
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          }
+        ]
+      ],
+      "components": {
+        "canvas": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.identity": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.params": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.image": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "audio": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "device": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "fonts": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        }
+      },
+      "fullFingerprintSameEverywhere": true
+    },
+    {
+      "config": "Firefox (privacy.resistFingerprinting)",
+      "sessions": [
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+            "components": {
+              "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+              "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "per-draw",
+              "webglImage": "per-draw",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1200x500",
+              "renderer": "Mozilla"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+            "components": {
+              "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+              "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "per-draw",
+              "webglImage": "per-draw",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1200x500",
+              "renderer": "Mozilla"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+            "components": {
+              "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+              "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "per-draw",
+              "webglImage": "per-draw",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1200x500",
+              "renderer": "Mozilla"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+            "components": {
+              "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+              "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "per-draw",
+              "webglImage": "per-draw",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1200x500",
+              "renderer": "Mozilla"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+            "components": {
+              "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+              "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "per-draw",
+              "webglImage": "per-draw",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1200x500",
+              "renderer": "Mozilla"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+            "components": {
+              "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+              "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "per-draw",
+              "webglImage": "per-draw",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1200x500",
+              "renderer": "Mozilla"
+            }
+          }
+        ]
+      ],
+      "components": {
+        "webgl.identity": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.params": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "audio": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "device": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "fonts": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        }
+      },
+      "fullFingerprintSameEverywhere": true
+    },
+    {
+      "config": "Firefox (privacy.fingerprintingProtection)",
+      "sessions": [
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+            "fingerprint": "78e3b0eee95bd5d6c61067da36833910123bbaeb4ae8a39f040db856c26279c6",
+            "components": {
+              "canvas": "520fada818bf8c8e991f6ea81237fc318b2298d256a53eac590de20e355daa82",
+              "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+              "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+              "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+              "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+            },
+            "verdicts": {
+              "canvas": "unmodified",
+              "webglImage": "unmodified",
+              "audio": "unmodified"
+            },
+            "values": {
+              "cores": 4,
+              "memory": "UNAVAILABLE",
+              "fonts": "18/79",
+              "dpr": 2,
+              "screen": "1280x720",
+              "renderer": "Intel(R) HD Graphics 400, or similar"
+            }
+          }
+        ]
+      ],
+      "components": {
+        "canvas": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.identity": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.params": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.image": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "audio": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "device": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "fonts": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        }
+      },
+      "fullFingerprintSameEverywhere": true
+    },
+    {
+      "config": "Brave (default Shields)",
+      "sessions": [
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "fingerprint": "f530c0c48baaef35c67e98fca975b90bf978033aa9fd0a2aa6d7cf84cd23f572",
+            "components": {
+              "canvas": "0e1388e27a7ba436d48b5b87b5981e0fbf844abd5feb614b96398c7e93eed29d",
+              "webgl.identity": "6def8fa112e0a3f7163bf2663c36a39e923390d8ebc182a296e85a91e49da1d9",
+              "webgl.params": "1ec5c0855e4e5c4d605638767927c95e75217cf1075bf92efe588278db2f9979",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "36101a2e28dbae3cf3263dbf4a326e0fd7d5c6d7a6ad579dec8351701ee3a37a",
+              "device": "364aa278f5af4bd8122ac71fa1110348558d37d00866e8b91bc23096b293052d",
+              "fonts": "85e2583a339ebbb430fcb4090dd38f36dbf34b290ef978b99a53a34384dad9e8",
+              "client_hints": "eea4c5044beba458c23248689f20570b2916f39cba1f18f0b664eeb4b5c1e0eb"
+            },
+            "verdicts": {
+              "canvas": "session-stable",
+              "webglImage": "unmodified",
+              "audio": "session-stable"
+            },
+            "values": {
+              "cores": 4,
+              "memory": 4,
+              "fonts": "13/79",
+              "dpr": 2,
+              "screen": "1280x800",
+              "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "fingerprint": "4b0a38b256e1761204203e1d148e55cd336a1a3f510217f0a27b22ad163a5f36",
+            "components": {
+              "canvas": "ce386f3768e899477f91905bb1f970fd36af24cdba54741ca32ff1d2d7b690e2",
+              "webgl.identity": "6def8fa112e0a3f7163bf2663c36a39e923390d8ebc182a296e85a91e49da1d9",
+              "webgl.params": "1ec5c0855e4e5c4d605638767927c95e75217cf1075bf92efe588278db2f9979",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "1e3738c0d1c1e3555262d84a4086d3d706d58d1e580f0ae378f3d6d84cd87c02",
+              "device": "fdc408d955302b7964f4e35f8a6376b801c90299b4d1dfb41711d3a3e2962b8b",
+              "fonts": "85e2583a339ebbb430fcb4090dd38f36dbf34b290ef978b99a53a34384dad9e8",
+              "client_hints": "eea4c5044beba458c23248689f20570b2916f39cba1f18f0b664eeb4b5c1e0eb"
+            },
+            "verdicts": {
+              "canvas": "session-stable",
+              "webglImage": "unmodified",
+              "audio": "session-stable"
+            },
+            "values": {
+              "cores": 4,
+              "memory": 8,
+              "fonts": "13/79",
+              "dpr": 2,
+              "screen": "1280x800",
+              "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "fingerprint": "04f5a0dd2eefac5efba6c25543fc8f84eadef1dc1188aec6a8e873be7d0bf142",
+            "components": {
+              "canvas": "3912eb2d67a99598aca7c942e78cb4d02d75eaf3e1cf537d649eaba800782433",
+              "webgl.identity": "6def8fa112e0a3f7163bf2663c36a39e923390d8ebc182a296e85a91e49da1d9",
+              "webgl.params": "1ec5c0855e4e5c4d605638767927c95e75217cf1075bf92efe588278db2f9979",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "d9deb3100d29bdb12b4229abcb4267d029e5680d891cba83fad8f6a0fe731ade",
+              "device": "fc9ac9b1ea5a56978844c89983549dc908a3cd943c2b5a1ec893997642412c21",
+              "fonts": "85e2583a339ebbb430fcb4090dd38f36dbf34b290ef978b99a53a34384dad9e8",
+              "client_hints": "eea4c5044beba458c23248689f20570b2916f39cba1f18f0b664eeb4b5c1e0eb"
+            },
+            "verdicts": {
+              "canvas": "session-stable",
+              "webglImage": "unmodified",
+              "audio": "session-stable"
+            },
+            "values": {
+              "cores": 4,
+              "memory": 16,
+              "fonts": "13/79",
+              "dpr": 2,
+              "screen": "1280x800",
+              "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "fingerprint": "f4db81f069dcefd0e6faca8392eed0e772b06bab04318ee223db06c79d50f191",
+            "components": {
+              "canvas": "9ce3282308fb252f689ffa6b9db2fff6a07c33123bd364d032b02c10ded2de5c",
+              "webgl.identity": "6def8fa112e0a3f7163bf2663c36a39e923390d8ebc182a296e85a91e49da1d9",
+              "webgl.params": "1ec5c0855e4e5c4d605638767927c95e75217cf1075bf92efe588278db2f9979",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "0f3eb1c02cb3710924eb51c0a4e16eea8f637e6cf9797b45bd2477269fd5941a",
+              "device": "364aa278f5af4bd8122ac71fa1110348558d37d00866e8b91bc23096b293052d",
+              "fonts": "85e2583a339ebbb430fcb4090dd38f36dbf34b290ef978b99a53a34384dad9e8",
+              "client_hints": "eea4c5044beba458c23248689f20570b2916f39cba1f18f0b664eeb4b5c1e0eb"
+            },
+            "verdicts": {
+              "canvas": "session-stable",
+              "webglImage": "unmodified",
+              "audio": "session-stable"
+            },
+            "values": {
+              "cores": 4,
+              "memory": 4,
+              "fonts": "13/79",
+              "dpr": 2,
+              "screen": "1280x800",
+              "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+            }
+          }
+        ],
+        [
+          {
+            "site": "http://localhost:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "fingerprint": "40d39ec0278112751a74cc8634651f34817e494759c7fe6f1963a53417a7bb35",
+            "components": {
+              "canvas": "93851dacd56e26db144f8ee33d4221e2e0b444516cd9dde130d1b2fa218e67a7",
+              "webgl.identity": "6def8fa112e0a3f7163bf2663c36a39e923390d8ebc182a296e85a91e49da1d9",
+              "webgl.params": "1ec5c0855e4e5c4d605638767927c95e75217cf1075bf92efe588278db2f9979",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "d8cbda35fdfe805d004af2f337383e69ce7f8e8b930fb44df81d7a3a4c9a8b23",
+              "device": "fdc408d955302b7964f4e35f8a6376b801c90299b4d1dfb41711d3a3e2962b8b",
+              "fonts": "85e2583a339ebbb430fcb4090dd38f36dbf34b290ef978b99a53a34384dad9e8",
+              "client_hints": "eea4c5044beba458c23248689f20570b2916f39cba1f18f0b664eeb4b5c1e0eb"
+            },
+            "verdicts": {
+              "canvas": "session-stable",
+              "webglImage": "unmodified",
+              "audio": "session-stable"
+            },
+            "values": {
+              "cores": 4,
+              "memory": 8,
+              "fonts": "13/79",
+              "dpr": 2,
+              "screen": "1280x800",
+              "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+            }
+          },
+          {
+            "site": "http://127.0.0.1:5173",
+            "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+            "fingerprint": "367f72a405008ca284fc4eec183a2495b348d72cdc24644672ad096529d16d03",
+            "components": {
+              "canvas": "eb43de65888ea93d510b465f3d48743deedacaf3f61c8a643951d0f3d9196de9",
+              "webgl.identity": "6def8fa112e0a3f7163bf2663c36a39e923390d8ebc182a296e85a91e49da1d9",
+              "webgl.params": "1ec5c0855e4e5c4d605638767927c95e75217cf1075bf92efe588278db2f9979",
+              "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+              "audio": "7ea44069ba4580dc1b73f8301735e5b5636d80fba76fbb9f799792482762334c",
+              "device": "fdc408d955302b7964f4e35f8a6376b801c90299b4d1dfb41711d3a3e2962b8b",
+              "fonts": "85e2583a339ebbb430fcb4090dd38f36dbf34b290ef978b99a53a34384dad9e8",
+              "client_hints": "eea4c5044beba458c23248689f20570b2916f39cba1f18f0b664eeb4b5c1e0eb"
+            },
+            "verdicts": {
+              "canvas": "session-stable",
+              "webglImage": "unmodified",
+              "audio": "session-stable"
+            },
+            "values": {
+              "cores": 4,
+              "memory": 8,
+              "fonts": "13/79",
+              "dpr": 2,
+              "screen": "1280x800",
+              "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)"
+            }
+          }
+        ]
+      ],
+      "components": {
+        "canvas": {
+          "sameAcrossSites": [
+            false,
+            false,
+            false
+          ],
+          "sameAcrossSessions": [
+            false,
+            false
+          ],
+          "sameEverywhere": false
+        },
+        "webgl.identity": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.params": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "webgl.image": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "audio": {
+          "sameAcrossSites": [
+            false,
+            false,
+            false
+          ],
+          "sameAcrossSessions": [
+            false,
+            false
+          ],
+          "sameEverywhere": false
+        },
+        "device": {
+          "sameAcrossSites": [
+            false,
+            false,
+            true
+          ],
+          "sameAcrossSessions": [
+            false,
+            false
+          ],
+          "sameEverywhere": false
+        },
+        "fonts": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        },
+        "client_hints": {
+          "sameAcrossSites": [
+            true,
+            true,
+            true
+          ],
+          "sameAcrossSessions": [
+            true,
+            true
+          ],
+          "sameEverywhere": true
+        }
+      },
+      "fullFingerprintSameEverywhere": false
+    }
+  ]
+}

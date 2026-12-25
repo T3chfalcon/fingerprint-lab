@@ -22,6 +22,8 @@ What you can do with it:
 - **Browser Comparison:** compare runs from different browsers, with fairness checks that separate engine and environment differences from real protection.
 - **Research Reports:** PDF and JSON reports built only from your own runs, with identifying values left out by default.
 
+**Research notes** made with the lab are in [`docs/research/`](docs/research/): what Brave Shields actually changes between visits, and why Firefox’s canvas protection changes the exported file but not the pixels.
+
 Every value is computed live in your browser or observed by the lab's own server. Nothing is mocked. Nothing goes to a third party unless you switch it on: the WebRTC STUN request is off by default, and the cookieless re-identification check only runs after you tick a consent box. See [PRIVACY.md](PRIVACY.md).
 
 ## Sections
