@@ -1,0 +1,41 @@
+# Local:       docker compose up --build              -> http://localhost:8000
+# Production:  docker compose --profile proxy up -d --build   (edit deploy/Caddyfile first)
+services:
+  lab:
+    build: .
+    ports:
+      - "8000:8000"
+      # - "53:5353/udp"   # optional authoritative DNS probe (needs LAB_DNS_ZONE)
+    environment:
+      # Local defaults: simulation on, live HSTS off.
+      LAB_ALLOW_SIMULATION: "true"
+      LAB_CORS_ORIGINS: "http://localhost:5173,http://localhost:8000"
+      # --- production (uncomment with the proxy profile) ---
+      # LAB_HSTS_BASE_DOMAIN: "hsts.example.com"
+      # LAB_ALLOW_SIMULATION: "false"
+      # LAB_DNS_ZONE: "dns.example.com"
+      # LAB_DNS_ANSWER_IP: "203.0.113.10"
+      # LAB_GEOIP_DB: "/data/GeoLite2-City.mmdb"
+      # FORWARDED_ALLOW_IPS: "*"          # only safe when :8000 is not published
+    # volumes:
+    #   - ./data:/data:ro
+    restart: unless-stopped
+
+  caddy:
+    profiles: ["proxy"]
+    # Wildcard certs need a DNS-01 provider plugin; build Caddy with e.g.
+    #   xcaddy build --with github.com/caddy-dns/cloudflare
+    image: caddy-cloudflare:latest
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      CF_API_TOKEN: "${CF_API_TOKEN:-}"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [lab]
+    restart: unless-stopped
+
+volumes:
+  caddy_data:

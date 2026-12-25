@@ -1,0 +1,40 @@
+# Production reverse proxy for the HSTS supercookie live mode.
+#
+#   lab.example.com          the UI + API (must ALSO be reachable over plain http
+#                            for the read phase: mixed-content auto-upgrade would
+#                            otherwise force every http:// probe to https)
+#   *.hsts.example.com       m, b00..b23 bit hosts — http AND https, no redirect,
+#                            no proxy-added HSTS, wildcard cert via DNS-01
+#
+# Never add includeSubDomains HSTS on example.com: it would pin every bit host.
+# Avoid HSTS-preloaded TLDs (.dev, .app, .page, ...) entirely.
+
+{
+	email admin@example.com
+	# Stop Caddy from redirecting http -> https for the hosts declared below
+	# with explicit http:// site blocks.
+	auto_https disable_redirects
+}
+
+# ---- Lab UI / API --------------------------------------------------------
+lab.example.com, http://lab.example.com {
+	reverse_proxy lab:8000
+}
+
+# ---- HSTS bit hosts, HTTPS (write phase + upgraded reads) -----------------
+*.hsts.example.com {
+	tls {
+		dns cloudflare {env.CF_API_TOKEN}
+	}
+	# Caddy sets X-Forwarded-Proto=https and preserves Host automatically.
+	reverse_proxy lab:8000
+}
+
+# ---- HSTS bit hosts, plain HTTP (reads of 0-bits) -------------------------
+http://*.hsts.example.com {
+	reverse_proxy lab:8000
+}
+
+# Optional TLS fingerprint hook: Caddy does not compute JA3/JA4 natively.
+# Put a JA4-capable terminator in front (e.g. nginx + ja4 module, HAProxy,
+# Cloudflare) and forward X-JA4-Fingerprint; the backend displays it.

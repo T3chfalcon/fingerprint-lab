@@ -1,0 +1,1093 @@
+{
+  "format": "fingerprint-lab-runs",
+  "version": 1,
+  "exportedAt": "2026-12-25T05:38:02.377Z",
+  "runs": [
+    {
+      "id": "d7233bcd-a5b4-4ba2-b31b-2d18290b3e15",
+      "name": "Firefox (default) — before",
+      "role": "before",
+      "defenceId": "firefox-rfp",
+      "note": "",
+      "createdAt": "2026-12-25T05:37:34.283Z",
+      "imported": false,
+      "experiments": [
+        "hsts",
+        "timing",
+        "network",
+        "rendering",
+        "hardware"
+      ],
+      "signals": [
+        {
+          "id": "timerResolution",
+          "label": "Timer resolution",
+          "experiment": "timing",
+          "status": "exposed",
+          "reason": null,
+          "value": "1.000 ms",
+          "withheld": false,
+          "digest": "3ee46d6f2358265913ef73ece03f930fa8d4ce37a4cead4f2faf0406e9e8a0b9",
+          "source": "browser"
+        },
+        {
+          "id": "headerOrder",
+          "label": "HTTP header order",
+          "experiment": "network",
+          "status": "exposed",
+          "reason": null,
+          "value": "70a6c541603e6f5e",
+          "withheld": false,
+          "digest": "2d3783b90ab0bcfd12e2b7a98960f4b1a4da50b7137e0e4542c2874f75c1cc87",
+          "source": "server"
+        },
+        {
+          "id": "webrtcLocal",
+          "label": "WebRTC local IP addresses",
+          "experiment": "network",
+          "status": "restricted",
+          "reason": "hidden behind mDNS names",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "canvas",
+          "label": "Canvas drawing (pixels)",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "29f1be05ff05503d",
+          "withheld": false,
+          "digest": "447f6cee8d81552eedd6bcfdee5801f88f23e617c88b6544ae27463bb8c93fbf",
+          "source": "browser"
+        },
+        {
+          "id": "canvasEmoji",
+          "label": "Emoji rendering (pixels)",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "54235619d06239cb",
+          "withheld": false,
+          "digest": "609a1a8b7566a6a631c397886de3226e30c92face188078d6e6c7bada3420aa1",
+          "source": "browser"
+        },
+        {
+          "id": "webglVendor",
+          "label": "WebGL renderer string",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "Intel(R) HD Graphics 400, or similar",
+          "withheld": false,
+          "digest": "5efc53244672127fe84f277cdd9cf1896277e5ea9b045570c310ce2fd4338888",
+          "source": "browser"
+        },
+        {
+          "id": "webglParams",
+          "label": "WebGL limits and extensions",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "023914134e1a6e83",
+          "withheld": false,
+          "digest": "53f2eb4189441a12ed7a4ded8b35ae97f31d6ceb9c5e349612ce511a00ce9637",
+          "source": "browser"
+        },
+        {
+          "id": "webglImage",
+          "label": "WebGL drawing",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "743bffb55b1e49df",
+          "withheld": false,
+          "digest": "d5ba397f78ddbde3affd3f8cc8915987e425d7f18e3fa5deeb5f85db0f3f80f3",
+          "source": "browser"
+        },
+        {
+          "id": "audio",
+          "label": "Audio processing result",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "35.749972093850",
+          "withheld": false,
+          "digest": "fd44a849dcb6f51d50172b4283bf8c884caa16b8be76019eb3d332b757f4e16b",
+          "source": "browser"
+        },
+        {
+          "id": "userAgent",
+          "label": "User-Agent",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "withheld": false,
+          "digest": "6459ffc3af6773caba6d1a16925e95f1316214984eb98f60113b42647d828f24",
+          "source": "browser"
+        },
+        {
+          "id": "platform",
+          "label": "navigator.platform",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Linux x86_64",
+          "withheld": false,
+          "digest": "fe588a3632fd3a11a59196c7a6a11e8c369b639e469d5657160fb3fffe2b7dbe",
+          "source": "browser"
+        },
+        {
+          "id": "clientHints",
+          "label": "Client Hints (high entropy)",
+          "experiment": "hardware",
+          "status": "restricted",
+          "reason": "navigator.userAgentData (User-Agent Client Hints) is a Chromium-only API; Firefox and Safari do not implement it",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "fonts",
+          "label": "Detectable fonts",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "18 of 79",
+          "withheld": false,
+          "digest": "bd2baa672c6c4b4c48fb139097f58f7fadb4d2557d6da9479c498823938cc84f",
+          "source": "inferred"
+        },
+        {
+          "id": "screen",
+          "label": "Screen size and colour depth",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1366×768 (available 1366×768), 24-bit",
+          "withheld": false,
+          "digest": "7687acc21c0af0f41a1cec0d81fd71c4da10dc0c31c8aed58829e2f55432f71d",
+          "source": "browser"
+        },
+        {
+          "id": "devicePixelRatio",
+          "label": "Device pixel ratio",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1",
+          "withheld": false,
+          "digest": "a5f763e9ebe18b1669e3881c44f909ae622b658a4fe9517896b98e3d7f505ba7",
+          "source": "browser"
+        },
+        {
+          "id": "timezone",
+          "label": "Timezone",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "[redacted timezone]",
+          "withheld": false,
+          "digest": "417d7f083ac9ede0acc35cc791acbc1feef38104e8e92ecbdbc5a12e0b0ed60c",
+          "source": "browser"
+        },
+        {
+          "id": "languages",
+          "label": "Languages",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "en-US, en",
+          "withheld": false,
+          "digest": "f7a86e5d59d73a16d0434a1b3c1b4757ddba6083d4849ee171b46b47ec43bfd2",
+          "source": "browser"
+        },
+        {
+          "id": "hardwareConcurrency",
+          "label": "Logical CPU cores",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "4",
+          "withheld": false,
+          "digest": "825b8f22c07f4e425c376e511beca4a2defb4d2ca31d0e7dcd589d4abf1b2512",
+          "source": "browser"
+        },
+        {
+          "id": "deviceMemory",
+          "label": "Memory class (GB)",
+          "experiment": "hardware",
+          "status": "restricted",
+          "reason": "navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "touch",
+          "label": "Max touch points",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "0",
+          "withheld": false,
+          "digest": "d648e9897ca0335e0a5e2094cf7d10038634f0653986e52de85365fb54495116",
+          "source": "browser"
+        },
+        {
+          "id": "mediaDevices",
+          "label": "Media device counts",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1 mic · 1 cam · 0 out",
+          "withheld": false,
+          "digest": "8c56081964b128d3dee3044e6149ad5f18cf1962e8fbf5f40bb268e4590ab90d",
+          "source": "browser"
+        },
+        {
+          "id": "mediaFeatures",
+          "label": "Media preferences",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "none active",
+          "withheld": false,
+          "digest": "77e7412d87fe0925c36671c817cf5744f24b08b09245bd425c65a65c91cebb2b",
+          "source": "browser"
+        }
+      ],
+      "flags": [
+        {
+          "experiment": "hsts",
+          "id": "hsts-none",
+          "severity": "ok",
+          "source": "simulated",
+          "title": "No HSTS identifier present"
+        },
+        {
+          "experiment": "timing",
+          "id": "cache-sniff-inconclusive",
+          "severity": "info",
+          "source": "inferred",
+          "title": "Inconclusive: timing did not reliably beat guessing in this run"
+        },
+        {
+          "experiment": "timing",
+          "id": "transfer-oracle",
+          "severity": "warning",
+          "source": "browser",
+          "title": "transferSize revealed cache state for all 20 files"
+        },
+        {
+          "experiment": "network",
+          "id": "geo-unavailable",
+          "severity": "info",
+          "source": "server",
+          "title": "IP-vs-timezone check not configured"
+        },
+        {
+          "experiment": "network",
+          "id": "tls-unavailable",
+          "severity": "info",
+          "source": "server",
+          "title": "TLS fingerprint (JA3/JA4) not captured"
+        },
+        {
+          "experiment": "network",
+          "id": "webrtc-mdns",
+          "severity": "ok",
+          "source": "browser",
+          "title": "Local IPs masked with mDNS"
+        },
+        {
+          "experiment": "rendering",
+          "id": "canvas-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Canvas: Stable, no modification detected"
+        },
+        {
+          "experiment": "rendering",
+          "id": "webgl-unmasked",
+          "severity": "warning",
+          "source": "browser",
+          "title": "GPU model exposed via WEBGL_debug_renderer_info"
+        },
+        {
+          "experiment": "rendering",
+          "id": "webgl-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "WebGL drawing: Stable, no modification detected"
+        },
+        {
+          "experiment": "rendering",
+          "id": "audio-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Audio: Stable, no modification detected"
+        },
+        {
+          "experiment": "hardware",
+          "id": "webdriver",
+          "severity": "info",
+          "source": "browser",
+          "title": "navigator.webdriver is true"
+        }
+      ],
+      "network": {
+        "clientIp": "508cc0fe26185d71343b0aaa99a7a8c8a45392f278d5f16b37faef9bf114cc58",
+        "clientIpScope": "loopback",
+        "resolver": null,
+        "ecs": null
+      },
+      "correlation": {
+        "fingerprint": "37e4e2bb07f4a5233ff754dd8043e0879b0b6c022ff8e9b2a40f6493630f67f5",
+        "components": {
+          "canvas": "29f1be05ff05503d7503da59918cc395254e5c2951ef88bb1d7e934842a44def",
+          "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+          "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+          "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+          "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+          "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+          "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+        }
+      },
+      "reidentification": null
+    },
+    {
+      "id": "2c234e87-ab8e-4c17-968e-2827d2243247",
+      "name": "Firefox (default) — control",
+      "role": "control",
+      "defenceId": "firefox-rfp",
+      "note": "",
+      "createdAt": "2026-12-25T05:37:48.459Z",
+      "imported": false,
+      "experiments": [
+        "hsts",
+        "timing",
+        "network",
+        "rendering",
+        "hardware"
+      ],
+      "signals": [
+        {
+          "id": "timerResolution",
+          "label": "Timer resolution",
+          "experiment": "timing",
+          "status": "exposed",
+          "reason": null,
+          "value": "1.000 ms",
+          "withheld": false,
+          "digest": "3ee46d6f2358265913ef73ece03f930fa8d4ce37a4cead4f2faf0406e9e8a0b9",
+          "source": "browser"
+        },
+        {
+          "id": "headerOrder",
+          "label": "HTTP header order",
+          "experiment": "network",
+          "status": "exposed",
+          "reason": null,
+          "value": "70a6c541603e6f5e",
+          "withheld": false,
+          "digest": "2d3783b90ab0bcfd12e2b7a98960f4b1a4da50b7137e0e4542c2874f75c1cc87",
+          "source": "server"
+        },
+        {
+          "id": "webrtcLocal",
+          "label": "WebRTC local IP addresses",
+          "experiment": "network",
+          "status": "restricted",
+          "reason": "hidden behind mDNS names",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "canvas",
+          "label": "Canvas drawing (pixels)",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "29f1be05ff05503d",
+          "withheld": false,
+          "digest": "447f6cee8d81552eedd6bcfdee5801f88f23e617c88b6544ae27463bb8c93fbf",
+          "source": "browser"
+        },
+        {
+          "id": "canvasEmoji",
+          "label": "Emoji rendering (pixels)",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "54235619d06239cb",
+          "withheld": false,
+          "digest": "609a1a8b7566a6a631c397886de3226e30c92face188078d6e6c7bada3420aa1",
+          "source": "browser"
+        },
+        {
+          "id": "webglVendor",
+          "label": "WebGL renderer string",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "Intel(R) HD Graphics 400, or similar",
+          "withheld": false,
+          "digest": "5efc53244672127fe84f277cdd9cf1896277e5ea9b045570c310ce2fd4338888",
+          "source": "browser"
+        },
+        {
+          "id": "webglParams",
+          "label": "WebGL limits and extensions",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "023914134e1a6e83",
+          "withheld": false,
+          "digest": "53f2eb4189441a12ed7a4ded8b35ae97f31d6ceb9c5e349612ce511a00ce9637",
+          "source": "browser"
+        },
+        {
+          "id": "webglImage",
+          "label": "WebGL drawing",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "743bffb55b1e49df",
+          "withheld": false,
+          "digest": "d5ba397f78ddbde3affd3f8cc8915987e425d7f18e3fa5deeb5f85db0f3f80f3",
+          "source": "browser"
+        },
+        {
+          "id": "audio",
+          "label": "Audio processing result",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "35.749972093850",
+          "withheld": false,
+          "digest": "fd44a849dcb6f51d50172b4283bf8c884caa16b8be76019eb3d332b757f4e16b",
+          "source": "browser"
+        },
+        {
+          "id": "userAgent",
+          "label": "User-Agent",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "withheld": false,
+          "digest": "6459ffc3af6773caba6d1a16925e95f1316214984eb98f60113b42647d828f24",
+          "source": "browser"
+        },
+        {
+          "id": "platform",
+          "label": "navigator.platform",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Linux x86_64",
+          "withheld": false,
+          "digest": "fe588a3632fd3a11a59196c7a6a11e8c369b639e469d5657160fb3fffe2b7dbe",
+          "source": "browser"
+        },
+        {
+          "id": "clientHints",
+          "label": "Client Hints (high entropy)",
+          "experiment": "hardware",
+          "status": "restricted",
+          "reason": "navigator.userAgentData (User-Agent Client Hints) is a Chromium-only API; Firefox and Safari do not implement it",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "fonts",
+          "label": "Detectable fonts",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "18 of 79",
+          "withheld": false,
+          "digest": "bd2baa672c6c4b4c48fb139097f58f7fadb4d2557d6da9479c498823938cc84f",
+          "source": "inferred"
+        },
+        {
+          "id": "screen",
+          "label": "Screen size and colour depth",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1366×768 (available 1366×768), 24-bit",
+          "withheld": false,
+          "digest": "7687acc21c0af0f41a1cec0d81fd71c4da10dc0c31c8aed58829e2f55432f71d",
+          "source": "browser"
+        },
+        {
+          "id": "devicePixelRatio",
+          "label": "Device pixel ratio",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1",
+          "withheld": false,
+          "digest": "a5f763e9ebe18b1669e3881c44f909ae622b658a4fe9517896b98e3d7f505ba7",
+          "source": "browser"
+        },
+        {
+          "id": "timezone",
+          "label": "Timezone",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "[redacted timezone]",
+          "withheld": false,
+          "digest": "417d7f083ac9ede0acc35cc791acbc1feef38104e8e92ecbdbc5a12e0b0ed60c",
+          "source": "browser"
+        },
+        {
+          "id": "languages",
+          "label": "Languages",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "en-US, en",
+          "withheld": false,
+          "digest": "f7a86e5d59d73a16d0434a1b3c1b4757ddba6083d4849ee171b46b47ec43bfd2",
+          "source": "browser"
+        },
+        {
+          "id": "hardwareConcurrency",
+          "label": "Logical CPU cores",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "4",
+          "withheld": false,
+          "digest": "825b8f22c07f4e425c376e511beca4a2defb4d2ca31d0e7dcd589d4abf1b2512",
+          "source": "browser"
+        },
+        {
+          "id": "deviceMemory",
+          "label": "Memory class (GB)",
+          "experiment": "hardware",
+          "status": "restricted",
+          "reason": "navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "touch",
+          "label": "Max touch points",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "0",
+          "withheld": false,
+          "digest": "d648e9897ca0335e0a5e2094cf7d10038634f0653986e52de85365fb54495116",
+          "source": "browser"
+        },
+        {
+          "id": "mediaDevices",
+          "label": "Media device counts",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1 mic · 1 cam · 0 out",
+          "withheld": false,
+          "digest": "8c56081964b128d3dee3044e6149ad5f18cf1962e8fbf5f40bb268e4590ab90d",
+          "source": "browser"
+        },
+        {
+          "id": "mediaFeatures",
+          "label": "Media preferences",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "none active",
+          "withheld": false,
+          "digest": "77e7412d87fe0925c36671c817cf5744f24b08b09245bd425c65a65c91cebb2b",
+          "source": "browser"
+        }
+      ],
+      "flags": [
+        {
+          "experiment": "hsts",
+          "id": "hsts-none",
+          "severity": "ok",
+          "source": "simulated",
+          "title": "No HSTS identifier present"
+        },
+        {
+          "experiment": "timing",
+          "id": "cache-sniff",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Timing revealed cache state better than chance"
+        },
+        {
+          "experiment": "timing",
+          "id": "transfer-oracle",
+          "severity": "warning",
+          "source": "browser",
+          "title": "transferSize revealed cache state for all 20 files"
+        },
+        {
+          "experiment": "network",
+          "id": "geo-unavailable",
+          "severity": "info",
+          "source": "server",
+          "title": "IP-vs-timezone check not configured"
+        },
+        {
+          "experiment": "network",
+          "id": "tls-unavailable",
+          "severity": "info",
+          "source": "server",
+          "title": "TLS fingerprint (JA3/JA4) not captured"
+        },
+        {
+          "experiment": "network",
+          "id": "webrtc-mdns",
+          "severity": "ok",
+          "source": "browser",
+          "title": "Local IPs masked with mDNS"
+        },
+        {
+          "experiment": "rendering",
+          "id": "canvas-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Canvas: Stable, no modification detected"
+        },
+        {
+          "experiment": "rendering",
+          "id": "webgl-unmasked",
+          "severity": "warning",
+          "source": "browser",
+          "title": "GPU model exposed via WEBGL_debug_renderer_info"
+        },
+        {
+          "experiment": "rendering",
+          "id": "webgl-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "WebGL drawing: Stable, no modification detected"
+        },
+        {
+          "experiment": "rendering",
+          "id": "audio-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Audio: Stable, no modification detected"
+        },
+        {
+          "experiment": "hardware",
+          "id": "webdriver",
+          "severity": "info",
+          "source": "browser",
+          "title": "navigator.webdriver is true"
+        }
+      ],
+      "network": {
+        "clientIp": "508cc0fe26185d71343b0aaa99a7a8c8a45392f278d5f16b37faef9bf114cc58",
+        "clientIpScope": "loopback",
+        "resolver": null,
+        "ecs": null
+      },
+      "correlation": {
+        "fingerprint": "37e4e2bb07f4a5233ff754dd8043e0879b0b6c022ff8e9b2a40f6493630f67f5",
+        "components": {
+          "canvas": "29f1be05ff05503d7503da59918cc395254e5c2951ef88bb1d7e934842a44def",
+          "webgl.identity": "1e625a0174dd1ff1b477b5397348f46bff0029c279dcef7719fde1a99b78c7f6",
+          "webgl.params": "023914134e1a6e8314a9ca0b3fab399643236aa6763a93fff1c7ba20e211c9d4",
+          "webgl.image": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+          "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+          "device": "8cda04f79b105c51e64a5a57e94f2222f2410c41d9e824b680db06411d1f896e",
+          "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+        }
+      },
+      "reidentification": null
+    },
+    {
+      "id": "f6b3b663-6a8e-40d6-865d-191ecdd588ee",
+      "name": "Firefox (privacy.resistFingerprinting) — after",
+      "role": "after",
+      "defenceId": "firefox-rfp",
+      "note": "",
+      "createdAt": "2026-12-25T05:38:01.505Z",
+      "imported": false,
+      "experiments": [
+        "hsts",
+        "timing",
+        "network",
+        "rendering",
+        "hardware"
+      ],
+      "signals": [
+        {
+          "id": "timerResolution",
+          "label": "Timer resolution",
+          "experiment": "timing",
+          "status": "exposed",
+          "reason": null,
+          "value": "16.667 ms",
+          "withheld": false,
+          "digest": "bb8c5849ddc64c8e3118f638d2041fcaa01149d7803b9a7fefffc09e2d002501",
+          "source": "browser"
+        },
+        {
+          "id": "headerOrder",
+          "label": "HTTP header order",
+          "experiment": "network",
+          "status": "exposed",
+          "reason": null,
+          "value": "70a6c541603e6f5e",
+          "withheld": false,
+          "digest": "2d3783b90ab0bcfd12e2b7a98960f4b1a4da50b7137e0e4542c2874f75c1cc87",
+          "source": "server"
+        },
+        {
+          "id": "webrtcLocal",
+          "label": "WebRTC local IP addresses",
+          "experiment": "network",
+          "status": "restricted",
+          "reason": "hidden behind mDNS names",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "canvas",
+          "label": "Canvas drawing (pixels)",
+          "experiment": "rendering",
+          "status": "randomized",
+          "reason": null,
+          "value": "88f8134358b93b7a",
+          "withheld": false,
+          "digest": "86393598e2706ddc31cff1e5934438ef1cf9943a3814de2155b2f692302ef8b1",
+          "source": "browser"
+        },
+        {
+          "id": "canvasEmoji",
+          "label": "Emoji rendering (pixels)",
+          "experiment": "rendering",
+          "status": "randomized",
+          "reason": null,
+          "value": "545de862874123c8",
+          "withheld": false,
+          "digest": "93a6380e98f000973c47c65db18bb9d51bbb0a85e4680a2596a3b8152e412967",
+          "source": "browser"
+        },
+        {
+          "id": "webglVendor",
+          "label": "WebGL renderer string",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "Mozilla",
+          "withheld": false,
+          "digest": "6545784e237c6df69b0dcad106b9d6b16449801a13d603fdcd6ce0fe733e1750",
+          "source": "browser"
+        },
+        {
+          "id": "webglParams",
+          "label": "WebGL limits and extensions",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "7b9a9d91410d35bb",
+          "withheld": false,
+          "digest": "38276b9e58b71fb0ba8d024affceb02e4a2eca788bc8054c8a3d07020a9a81aa",
+          "source": "browser"
+        },
+        {
+          "id": "webglImage",
+          "label": "WebGL drawing",
+          "experiment": "rendering",
+          "status": "randomized",
+          "reason": null,
+          "value": "511f23fa1319dd38",
+          "withheld": false,
+          "digest": "1ff4fd0165ff3542f18f7c47cafa4c5d7c168306212261623736c451fb41a2c4",
+          "source": "browser"
+        },
+        {
+          "id": "audio",
+          "label": "Audio processing result",
+          "experiment": "rendering",
+          "status": "exposed",
+          "reason": null,
+          "value": "35.749972093850",
+          "withheld": false,
+          "digest": "fd44a849dcb6f51d50172b4283bf8c884caa16b8be76019eb3d332b757f4e16b",
+          "source": "browser"
+        },
+        {
+          "id": "userAgent",
+          "label": "User-Agent",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "withheld": false,
+          "digest": "6459ffc3af6773caba6d1a16925e95f1316214984eb98f60113b42647d828f24",
+          "source": "browser"
+        },
+        {
+          "id": "platform",
+          "label": "navigator.platform",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Linux x86_64",
+          "withheld": false,
+          "digest": "fe588a3632fd3a11a59196c7a6a11e8c369b639e469d5657160fb3fffe2b7dbe",
+          "source": "browser"
+        },
+        {
+          "id": "clientHints",
+          "label": "Client Hints (high entropy)",
+          "experiment": "hardware",
+          "status": "restricted",
+          "reason": "navigator.userAgentData (User-Agent Client Hints) is a Chromium-only API; Firefox and Safari do not implement it",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "fonts",
+          "label": "Detectable fonts",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "18 of 79",
+          "withheld": false,
+          "digest": "bd2baa672c6c4b4c48fb139097f58f7fadb4d2557d6da9479c498823938cc84f",
+          "source": "inferred"
+        },
+        {
+          "id": "screen",
+          "label": "Screen size and colour depth",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1200×600 (available 1200×600), 24-bit",
+          "withheld": false,
+          "digest": "74e51e8a228af833cbb3c14973246b5589684d4376c4a65c432dc7157859d522",
+          "source": "browser"
+        },
+        {
+          "id": "devicePixelRatio",
+          "label": "Device pixel ratio",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "2",
+          "withheld": false,
+          "digest": "969c978e737a6d0c80905ad96d7c4034f283e650895271ed2313026f6c1f264d",
+          "source": "browser"
+        },
+        {
+          "id": "timezone",
+          "label": "Timezone",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "Atlantic/Reykjavik",
+          "withheld": false,
+          "digest": "50a55f2a46837efd641a3706984a249a6c6bd6a83a49daf6aa6e4fb01d7f92cf",
+          "source": "browser"
+        },
+        {
+          "id": "languages",
+          "label": "Languages",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "en-US, en",
+          "withheld": false,
+          "digest": "f7a86e5d59d73a16d0434a1b3c1b4757ddba6083d4849ee171b46b47ec43bfd2",
+          "source": "browser"
+        },
+        {
+          "id": "hardwareConcurrency",
+          "label": "Logical CPU cores",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "4",
+          "withheld": false,
+          "digest": "825b8f22c07f4e425c376e511beca4a2defb4d2ca31d0e7dcd589d4abf1b2512",
+          "source": "browser"
+        },
+        {
+          "id": "deviceMemory",
+          "label": "Memory class (GB)",
+          "experiment": "hardware",
+          "status": "restricted",
+          "reason": "navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+          "value": "—",
+          "withheld": false,
+          "digest": null,
+          "source": "browser"
+        },
+        {
+          "id": "touch",
+          "label": "Max touch points",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "5",
+          "withheld": false,
+          "digest": "f42931fbd09fbe02f22f602c45786d30e2339aeafef061b2e227169e7ee639ac",
+          "source": "browser"
+        },
+        {
+          "id": "mediaDevices",
+          "label": "Media device counts",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "1 mic · 1 cam · 0 out",
+          "withheld": false,
+          "digest": "8c56081964b128d3dee3044e6149ad5f18cf1962e8fbf5f40bb268e4590ab90d",
+          "source": "browser"
+        },
+        {
+          "id": "mediaFeatures",
+          "label": "Media preferences",
+          "experiment": "hardware",
+          "status": "exposed",
+          "reason": null,
+          "value": "pointer: fine, hover: hover",
+          "withheld": false,
+          "digest": "2449227768fd68fb45c24c9e1d103924ed1c62096ff3f2024bf18fb4d76d9804",
+          "source": "browser"
+        }
+      ],
+      "flags": [
+        {
+          "experiment": "hsts",
+          "id": "hsts-none",
+          "severity": "ok",
+          "source": "simulated",
+          "title": "No HSTS identifier present"
+        },
+        {
+          "experiment": "timing",
+          "id": "cache-sniff",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Timing revealed cache state better than chance"
+        },
+        {
+          "experiment": "timing",
+          "id": "transfer-oracle",
+          "severity": "warning",
+          "source": "browser",
+          "title": "transferSize revealed cache state for all 20 files"
+        },
+        {
+          "experiment": "timing",
+          "id": "timer-rfp",
+          "severity": "info",
+          "source": "browser",
+          "title": "Coarse timer: 16.7 ms steps"
+        },
+        {
+          "experiment": "network",
+          "id": "geo-unavailable",
+          "severity": "info",
+          "source": "server",
+          "title": "IP-vs-timezone check not configured"
+        },
+        {
+          "experiment": "network",
+          "id": "tls-unavailable",
+          "severity": "info",
+          "source": "server",
+          "title": "TLS fingerprint (JA3/JA4) not captured"
+        },
+        {
+          "experiment": "network",
+          "id": "webrtc-mdns",
+          "severity": "ok",
+          "source": "browser",
+          "title": "Local IPs masked with mDNS"
+        },
+        {
+          "experiment": "rendering",
+          "id": "canvas-per-draw",
+          "severity": "ok",
+          "source": "inferred",
+          "title": "Canvas: Randomized on every read"
+        },
+        {
+          "experiment": "rendering",
+          "id": "webgl-unmasked",
+          "severity": "warning",
+          "source": "browser",
+          "title": "GPU model exposed via WEBGL_debug_renderer_info"
+        },
+        {
+          "experiment": "rendering",
+          "id": "webgl-per-draw",
+          "severity": "ok",
+          "source": "inferred",
+          "title": "WebGL drawing: Randomized on every read"
+        },
+        {
+          "experiment": "rendering",
+          "id": "audio-unmodified",
+          "severity": "warning",
+          "source": "inferred",
+          "title": "Audio: Stable, no modification detected"
+        },
+        {
+          "experiment": "hardware",
+          "id": "webdriver",
+          "severity": "info",
+          "source": "browser",
+          "title": "navigator.webdriver is true"
+        },
+        {
+          "experiment": "hardware",
+          "id": "letterbox",
+          "severity": "ok",
+          "source": "inferred",
+          "title": "Viewport looks letterboxed"
+        }
+      ],
+      "network": {
+        "clientIp": "508cc0fe26185d71343b0aaa99a7a8c8a45392f278d5f16b37faef9bf114cc58",
+        "clientIpScope": "loopback",
+        "resolver": null,
+        "ecs": null
+      },
+      "correlation": {
+        "fingerprint": "86022a4d8856fb4853f69932b10f297557ac944625c2c02921de55b6770ada6d",
+        "components": {
+          "webgl.identity": "169fb80a84a618ff9dea823d9456a5c114b937116bb2c948aa089927117da81d",
+          "webgl.params": "7b9a9d91410d35bbb930dc3f548d325baacb4fd7c10cb82ec73391d0555ef5e2",
+          "audio": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+          "device": "da343316cab4d0bcc32facbeaace91f06e0c4929c2424dedfee44d59b008d637",
+          "fonts": "3606c6b3fd0380d911239918ede43264cda96fb780d4b388702cb660debbd8c3"
+        }
+      },
+      "reidentification": null
+    }
+  ]
+}

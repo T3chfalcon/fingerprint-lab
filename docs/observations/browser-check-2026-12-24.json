@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-24T22:46:18.840Z",
+  "labUrl": "http://localhost:5173",
+  "runsPerConfig": 2,
+  "results": [
+    {
+      "config": "Brave (default Shields)",
+      "runs": [
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "canvas": {
+            "hash": "95510a90f7ba89afff2e7f4c479668632597ea2d3ad353c4ab2e53bd7ab05bca",
+            "pngHash": "c756f8d2c97e31d99eb90c46000202cea9fa1c25ef3c48753f9261cfb740a528",
+            "verdict": "session-stable",
+            "repeatIdentical": true,
+            "changedPixels": 0,
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 210,
+              "total": 1024,
+              "maxDelta": 1
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "renderer": "WebKit WebGL",
+            "imageHash": "0baee1fdb6451eaa5a5f71f5158026b45fceb8a3db40aa38c47229f0a67234a1",
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 16384,
+              "maxDelta": 0
+            }
+          },
+          "audio": {
+            "hash": "8090c401444584d879fe8430f45a1e42cf849f4bc9c1abc950739929c8c6d4c7",
+            "sum": 123.99781253536639,
+            "verdict": "session-stable",
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 2032,
+              "total": 2048,
+              "maxDelta": 0.00018405914306640625
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": 4,
+            "touch": 0,
+            "platform": "Linux x86_64",
+            "clientHints": true,
+            "fonts": "13/79",
+            "timezone": "[redacted timezone]",
+            "screen": "1280x800"
+          },
+          "timer": {
+            "minStepMs": 0.09999999962747097,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns"
+            ]
+          }
+        },
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "canvas": {
+            "hash": "e2b7f713002a04e083e036a8f6514a3c8209067903ac65884dbb36e177f0c6b2",
+            "pngHash": "66b28262d611394e728d017a83b44052f7787a31b0f3e2ccb2a6cd0f176ee157",
+            "verdict": "session-stable",
+            "repeatIdentical": true,
+            "changedPixels": 0,
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 202,
+              "total": 1024,
+              "maxDelta": 1
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "renderer": "WebKit WebGL",
+            "imageHash": "0baee1fdb6451eaa5a5f71f5158026b45fceb8a3db40aa38c47229f0a67234a1",
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 16384,
+              "maxDelta": 0
+            }
+          },
+          "audio": {
+            "hash": "926b5333ae7fd63a04b2c1aaec782dfd84a652daf7ecbea9798ce6c44a96c960",
+            "sum": 123.9820118171483,
+            "verdict": "session-stable",
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 2032,
+              "total": 2048,
+              "maxDelta": 0.00024774670600891113
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": 16,
+            "touch": 0,
+            "platform": "Linux x86_64",
+            "clientHints": true,
+            "fonts": "13/79",
+            "timezone": "[redacted timezone]",
+            "screen": "1280x800"
+          },
+          "timer": {
+            "minStepMs": 0.09999999962747097,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns"
+            ]
+          }
+        }
+      ],
+      "acrossSessions": {
+        "canvasPixelHashSame": false,
+        "canvasPngHashSame": false,
+        "webglImageHashSame": true,
+        "audioHashSame": false
+      }
+    },
+    {
+      "config": "Firefox (default)",
+      "runs": [
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "canvas": {
+            "hash": "29f1be05ff05503d7503da59918cc395254e5c2951ef88bb1d7e934842a44def",
+            "pngHash": "2c5e855d27c89b03a4f2399b631caba3639b577e0b4f89b364b9673a61bccc3d",
+            "verdict": "unmodified",
+            "repeatIdentical": true,
+            "changedPixels": 0,
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 1024,
+              "maxDelta": 0
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "Intel(R) HD Graphics 400, or similar",
+            "renderer": "Intel(R) HD Graphics 400, or similar",
+            "imageHash": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 16384,
+              "maxDelta": 0
+            }
+          },
+          "audio": {
+            "hash": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+            "sum": 35.749972093850374,
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 2048,
+              "maxDelta": 0
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": "UNAVAILABLE: navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+            "touch": 0,
+            "platform": "Linux x86_64",
+            "clientHints": false,
+            "fonts": "18/79",
+            "timezone": "[redacted timezone]",
+            "screen": "1366x768"
+          },
+          "timer": {
+            "minStepMs": 1,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns",
+              "host:mdns"
+            ]
+          }
+        },
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "canvas": {
+            "hash": "29f1be05ff05503d7503da59918cc395254e5c2951ef88bb1d7e934842a44def",
+            "pngHash": "ad2f60c4b5b6ed500129e582439185a477da948f1fe1de4c7746ce9cdaab696f",
+            "verdict": "unmodified",
+            "repeatIdentical": true,
+            "changedPixels": 0,
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 1024,
+              "maxDelta": 0
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "Intel(R) HD Graphics 400, or similar",
+            "renderer": "Intel(R) HD Graphics 400, or similar",
+            "imageHash": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 16384,
+              "maxDelta": 0
+            }
+          },
+          "audio": {
+            "hash": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+            "sum": 35.749972093850374,
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 2048,
+              "maxDelta": 0
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": "UNAVAILABLE: navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+            "touch": 0,
+            "platform": "Linux x86_64",
+            "clientHints": false,
+            "fonts": "18/79",
+            "timezone": "[redacted timezone]",
+            "screen": "1366x768"
+          },
+          "timer": {
+            "minStepMs": 1,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns",
+              "host:mdns"
+            ]
+          }
+        }
+      ],
+      "acrossSessions": {
+        "canvasPixelHashSame": true,
+        "canvasPngHashSame": false,
+        "webglImageHashSame": true,
+        "audioHashSame": true
+      }
+    },
+    {
+      "config": "Firefox (privacy.resistFingerprinting)",
+      "runs": [
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "canvas": {
+            "hash": "034a3d9176471ef47767115a0baf69d5afa0bb41353cb77b4b13373b6d28afc6",
+            "pngHash": "5e3654fc1eda8ff3dbf015a262bf7bad84e3fcf10111eef6eafe5494529db96d",
+            "verdict": "per-draw",
+            "repeatIdentical": false,
+            "changedPixels": 28800,
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 1024,
+              "total": 1024,
+              "maxDelta": 254
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "Mozilla",
+            "renderer": "Mozilla",
+            "imageHash": "728379a142dfec68d0ccbc39c4061a92627f0921b2d7d5a0fd4cc221f4344ad2",
+            "verdict": "per-draw",
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 16384,
+              "total": 16384,
+              "maxDelta": 255
+            }
+          },
+          "audio": {
+            "hash": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+            "sum": 35.749972093850374,
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 2048,
+              "maxDelta": 0
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": "UNAVAILABLE: navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+            "touch": 5,
+            "platform": "Linux x86_64",
+            "clientHints": false,
+            "fonts": "18/79",
+            "timezone": "Atlantic/Reykjavik",
+            "screen": "1200x600"
+          },
+          "timer": {
+            "minStepMs": 16.666999999999916,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns",
+              "host:mdns"
+            ]
+          }
+        },
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "canvas": {
+            "hash": "5f2b80a2c3948591406fcbf6c4bb4cced2a2916e9b4df76bd1657f0ada10fe26",
+            "pngHash": "1e3d7fa32895f2b2eb9437401c828516f4dfa1290207fc8ced0d9a3003174772",
+            "verdict": "per-draw",
+            "repeatIdentical": false,
+            "changedPixels": 28800,
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 1024,
+              "total": 1024,
+              "maxDelta": 253
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "Mozilla",
+            "renderer": "Mozilla",
+            "imageHash": "b77d8e3d01528d5ee047d117e711c082a695911d0663c59aa43ddef3cdbc3117",
+            "verdict": "per-draw",
+            "knownAnswer": {
+              "ok": false,
+              "mismatched": 16384,
+              "total": 16384,
+              "maxDelta": 251
+            }
+          },
+          "audio": {
+            "hash": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+            "sum": 35.749972093850374,
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 2048,
+              "maxDelta": 0
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": "UNAVAILABLE: navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+            "touch": 5,
+            "platform": "Linux x86_64",
+            "clientHints": false,
+            "fonts": "18/79",
+            "timezone": "Atlantic/Reykjavik",
+            "screen": "1200x600"
+          },
+          "timer": {
+            "minStepMs": 16.666999999999916,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns",
+              "host:mdns"
+            ]
+          }
+        }
+      ],
+      "acrossSessions": {
+        "canvasPixelHashSame": false,
+        "canvasPngHashSame": false,
+        "webglImageHashSame": false,
+        "audioHashSame": true
+      }
+    },
+    {
+      "config": "Firefox (fingerprintingProtection)",
+      "runs": [
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "canvas": {
+            "hash": "29f1be05ff05503d7503da59918cc395254e5c2951ef88bb1d7e934842a44def",
+            "pngHash": "a0722334ecc247c65fa2d98e676d91581d9a02b30a337a1125d9970686f5e67f",
+            "verdict": "unmodified",
+            "repeatIdentical": true,
+            "changedPixels": 0,
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 1024,
+              "maxDelta": 0
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "Intel(R) HD Graphics 400, or similar",
+            "renderer": "Intel(R) HD Graphics 400, or similar",
+            "imageHash": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 16384,
+              "maxDelta": 0
+            }
+          },
+          "audio": {
+            "hash": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+            "sum": 35.749972093850374,
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 2048,
+              "maxDelta": 0
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": "UNAVAILABLE: navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+            "touch": 0,
+            "platform": "Linux x86_64",
+            "clientHints": false,
+            "fonts": "18/79",
+            "timezone": "[redacted timezone]",
+            "screen": "1366x768"
+          },
+          "timer": {
+            "minStepMs": 1,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns",
+              "host:mdns"
+            ]
+          }
+        },
+        {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:156.0) Gecko/20100101 Firefox/156.0",
+          "canvas": {
+            "hash": "29f1be05ff05503d7503da59918cc395254e5c2951ef88bb1d7e934842a44def",
+            "pngHash": "98bb536d22fbf574ce491c923fffdbd0f5c6a1531e2b3f235930c5db9ac85098",
+            "verdict": "unmodified",
+            "repeatIdentical": true,
+            "changedPixels": 0,
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 1024,
+              "maxDelta": 0
+            }
+          },
+          "webgl": {
+            "unmaskedRenderer": "Intel(R) HD Graphics 400, or similar",
+            "renderer": "Intel(R) HD Graphics 400, or similar",
+            "imageHash": "743bffb55b1e49df7337f4103d45b6e567c6294f62164e946e12a6aa4318b3c4",
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 16384,
+              "maxDelta": 0
+            }
+          },
+          "audio": {
+            "hash": "04cf207be8d81c74fbe511bfd76294dddcd4b101e5f1cffec334a6eeef7676b3",
+            "sum": 35.749972093850374,
+            "verdict": "unmodified",
+            "knownAnswer": {
+              "ok": true,
+              "mismatched": 0,
+              "total": 2048,
+              "maxDelta": 0
+            }
+          },
+          "hardware": {
+            "cores": 4,
+            "memory": "UNAVAILABLE: navigator.deviceMemory: Chromium-only API; not implemented in Firefox or Safari",
+            "touch": 0,
+            "platform": "Linux x86_64",
+            "clientHints": false,
+            "fonts": "18/79",
+            "timezone": "[redacted timezone]",
+            "screen": "1366x768"
+          },
+          "timer": {
+            "minStepMs": 1,
+            "jitter": false
+          },
+          "webrtc": {
+            "candidates": [
+              "host:mdns",
+              "host:mdns"
+            ]
+          }
+        }
+      ],
+      "acrossSessions": {
+        "canvasPixelHashSame": true,
+        "canvasPngHashSame": false,
+        "webglImageHashSame": true,
+        "audioHashSame": true
+      }
+    }
+  ]
+}
