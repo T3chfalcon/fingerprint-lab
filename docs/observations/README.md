@@ -14,6 +14,25 @@ node scripts/browser-check.mjs --runs 2
 
 Each configuration is launched `--runs` times. Each launch uses a new, empty, temporary profile that is deleted afterwards, so each launch is a separate browser session. `--images yes` also stores the canvas PNGs. `--only firefox` limits the run to matching configurations.
 
+Other modes:
+
+| Option | What it does |
+|---|---|
+| `--headful yes` | Visible browser windows on the real display instead of headless mode (real GPU and screen). Combine with any mode. |
+| `--compare yes` | Saves runs through the Browser Comparison page in every installed configuration. |
+| `--defence yes` | Before/control/after runs through the Defence Lab page (Firefox default vs resistFingerprinting). |
+| `--crosssite yes` | In each session, measures on two different sites (`localhost` and `127.0.0.1` by default, `--sites a,b` to change) and records which stable-fingerprint parts stay identical across sites and across sessions. |
+| `--brave-qa yes` | Runs Brave’s own farbling QA page (dev-pages.brave.software) in fresh Brave sessions and records its values, to compare the lab with Brave’s own test. |
+| `--report yes --from f.json --pdf out.pdf` | Prints a Research Report to PDF through the page. |
+
+Sessions that stall are stopped after 2 minutes and recorded as failed.
+
+**Before publishing new files**, remove this machine’s timezone (it is read from the system, never written into the repository):
+
+```bash
+node scripts/redact-timezone.mjs docs/observations/new-file.json
+```
+
 ## 2026-12-25 — Research report printed to PDF (`../reports/example-browser-comparison-2026-12-25.pdf`)
 
 Produced with `node scripts/browser-check.mjs --report yes --from docs/observations/browser-comparison-runs-2026-12-25.json --pdf docs/reports/example-browser-comparison-2026-12-25.pdf`. Headless Brave opens the Research Reports page, imports the runs file through the page’s import control, chooses “A comparison of two browsers” (Firefox default session 1 vs Brave session 1, with both session-2 runs as repeats), presses Generate report, and prints with the browser’s print-to-PDF (the same path as the page’s “Save as PDF”). Result: 13 pages, US Letter (the browser’s default paper size). Checked with `pdftotext`: no app navigation or controls are printed; with the default redaction, the text contains no timezone, User-Agent, device name, GPU name, screen size or 64-character hashes.

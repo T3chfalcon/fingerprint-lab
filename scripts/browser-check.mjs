@@ -17,6 +17,9 @@
  *   separate browser sessions, which is how cross-session stability is tested.
  * - Headless browsers may render with a software GPU; results describe the
  *   headless configuration, not necessarily a visible desktop window.
+ *   --headful yes opens normal, visible windows instead (they close by themselves).
+ *   The browser then uses the real display and GPU, so the output contains this
+ *   machine's real screen and timezone: run scripts/redact-timezone.mjs before publishing.
  *
  * Chromium-family browsers are driven over the Chrome DevTools Protocol,
  * Firefox over WebDriver BiDi. No third-party packages are used.
@@ -45,11 +48,27 @@ const DEFENCE = args.defence === 'yes'
 // browser configuration, twice each (separate sessions), so same-browser repeat runs
 // and cross-browser comparisons can be made from one importable file.
 const COMPARE = args.compare === 'yes'
-const DEVICE_LABEL = 'test machine (headless)'
+// --headful yes: visible browser windows on the real display instead of headless mode.
+const HEADFUL = args.headful === 'yes'
+const DEVICE_LABEL = HEADFUL ? 'test machine (visible window)' : 'test machine (headless)'
+const CHROMIUM_MODE = HEADFUL ? ['--new-window'] : ['--headless=new']
+const FIREFOX_MODE = HEADFUL ? [] : ['--headless']
 // --report yes: import a runs file into the Research Reports page in headless Brave,
 // generate a browser-comparison report through the page, and print it with the
 // browser's own print-to-PDF (the same path as "Save as PDF").
 const REPORT = args.report === 'yes'
+// --crosssite yes: linkability research. In each browser session, measure on two
+// different sites (localhost and 127.0.0.1 are separate sites to the browser), and
+// repeat over --runs sessions. Records which stable-fingerprint parts stay identical
+// across sites and across sessions. Probe modules are imported directly, as in the
+// default mode; nothing is sent to the lab's server.
+const CROSSSITE = args.crosssite === 'yes'
+// --brave-qa yes: open Brave's own farbling QA page (dev-pages.brave.software) in
+// fresh Brave sessions and record the values it displays, to compare our probes
+// with Brave's own test across browser relaunches. Visits only that public page.
+const BRAVE_QA = args['brave-qa'] === 'yes'
+const BRAVE_QA_URLS = ['https://dev-pages.brave.software/fingerprinting/farbling.html']
+const SITE_URLS = (args.sites || 'http://localhost:5173/,http://127.0.0.1:5173/').split(',')
 
 const CONFIGS = [
   { name: 'Brave (default Shields)', engine: 'chromium', bin: 'brave-browser' },
@@ -102,6 +121,7 @@ const DEFENCE_CONFIGS = [
 const COMPARE_CONFIGS = [
   { name: 'Firefox (default)', engine: 'firefox', bin: 'firefox', prefs: {} },
   { name: 'Firefox (privacy.resistFingerprinting)', engine: 'firefox', bin: 'firefox', prefs: { 'privacy.resistFingerprinting': true } },
+  { name: 'Firefox (privacy.fingerprintingProtection)', engine: 'firefox', bin: 'firefox', prefs: { 'privacy.fingerprintingProtection': true } },
   { name: 'Brave (default Shields)', engine: 'chromium', bin: 'brave-browser' },
   { name: 'Chromium', engine: 'chromium', bin: 'chromium' },
   { name: 'Chromium (chromium-browser)', engine: 'chromium', bin: 'chromium-browser' },
@@ -204,8 +224,9 @@ async function waitFor(fn, timeoutMs, what) {
   throw new Error(`Timed out waiting for ${what}`)
 }
 
-async function runChromium(cfg, profile, expression = PROBE_EXPRESSION) {
-  const proc = spawn(cfg.bin, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore', detached: true })
+/** With `urls`, the expression runs on each URL in turn in the same browser session and an array is returned. */
+async function runChromium(cfg, profile, expression = PROBE_EXPRESSION, urls = null) {
+  const proc = spawn(cfg.bin, [...CHROMIUM_MODE, '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore', detached: true })
   try {
     const portFile = join(profile, 'DevToolsActivePort')
     const port = await waitFor(async () => existsSync(portFile) && (await readFile(portFile, 'utf8')).split('\n')[0], 20000, 'DevTools port')
@@ -213,18 +234,23 @@ async function runChromium(cfg, profile, expression = PROBE_EXPRESSION) {
     const page = targets.find((t) => t.type === 'page')
     const c = rpc(page.webSocketDebuggerUrl)
     await c.open
-    await c.send('Page.navigate', { url: LAB_URL })
-    await waitFor(async () => (await c.send('Runtime.evaluate', { expression: 'document.readyState', returnByValue: true })).result.value === 'complete', 20000, 'page load')
-    const res = await c.send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true })
-    if (res.exceptionDetails) throw new Error(res.exceptionDetails.exception?.description || res.exceptionDetails.text)
+    const out = []
+    for (const url of urls || [LAB_URL]) {
+      await c.send('Page.navigate', { url })
+      await sleep(300)
+      await waitFor(async () => (await c.send('Runtime.evaluate', { expression: 'document.readyState', returnByValue: true })).result.value === 'complete', 20000, 'page load')
+      const res = await c.send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true })
+      if (res.exceptionDetails) throw new Error(res.exceptionDetails.exception?.description || res.exceptionDetails.text)
+      out.push(JSON.parse(res.result.value))
+    }
     c.close()
-    return JSON.parse(res.result.value)
+    return urls ? out : out[0]
   } finally {
     await stop(proc)
   }
 }
 
-async function runFirefox(cfg, profile, port, expression = PROBE_EXPRESSION) {
+async function runFirefox(cfg, profile, port, expression = PROBE_EXPRESSION, urls = null) {
   const prefs = {
     'browser.shell.checkDefaultBrowser': false,
     'datareporting.policy.dataSubmissionEnabled': false,
@@ -233,7 +259,7 @@ async function runFirefox(cfg, profile, port, expression = PROBE_EXPRESSION) {
     ...cfg.prefs,
   }
   await writeFile(join(profile, 'user.js'), Object.entries(prefs).map(([k, v]) => `user_pref(${JSON.stringify(k)}, ${JSON.stringify(v)});`).join('\n'))
-  const proc = spawn(cfg.bin, ['--headless', '--no-remote', '--profile', profile, '--remote-debugging-port', String(port)], { stdio: 'ignore', detached: true })
+  const proc = spawn(cfg.bin, [...FIREFOX_MODE, '--no-remote', '--profile', profile, '--remote-debugging-port', String(port)], { stdio: 'ignore', detached: true })
   try {
     const c = await waitFor(async () => {
       const conn = rpc(`ws://127.0.0.1:${port}/session`)
@@ -243,14 +269,60 @@ async function runFirefox(cfg, profile, port, expression = PROBE_EXPRESSION) {
     await c.send('session.new', { capabilities: {} })
     const tree = await c.send('browsingContext.getTree', {})
     const context = tree.contexts[0].context
-    await c.send('browsingContext.navigate', { context, url: LAB_URL, wait: 'complete' })
-    const res = await c.send('script.evaluate', { expression, target: { context }, awaitPromise: true })
-    if (res.type === 'exception') throw new Error(res.exceptionDetails?.text || 'script exception')
+    const out = []
+    for (const url of urls || [LAB_URL]) {
+      await c.send('browsingContext.navigate', { context, url, wait: 'complete' })
+      const res = await c.send('script.evaluate', { expression, target: { context }, awaitPromise: true })
+      if (res.type === 'exception') throw new Error(res.exceptionDetails?.text || 'script exception')
+      out.push(JSON.parse(res.result.value))
+    }
     await c.send('browser.close', {}).catch(() => {})
     c.close()
-    return JSON.parse(res.result.value)
+    return urls ? out : out[0]
   } finally {
     await stop(proc)
+  }
+}
+
+/**
+ * Run one browser session with a time limit. A session that stalls (for example
+ * a script evaluation that never returns) is abandoned, every process using its
+ * temporary profile is stopped, and the session is recorded as failed.
+ */
+const SESSION_LIMIT_MS = 120000
+async function withSessionLimit(profile, run) {
+  let timer
+  const limit = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`session did not finish within ${SESSION_LIMIT_MS / 1000} s`)), SESSION_LIMIT_MS)
+  })
+  try {
+    return await Promise.race([run(), limit])
+  } catch (e) {
+    await killByProfile(profile)
+    throw e
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+/** Stop every process whose command line names this temporary profile. */
+async function killByProfile(profile) {
+  const { readdir } = await import('node:fs/promises')
+  const pids = []
+  for (const pid of await readdir('/proc').catch(() => [])) {
+    if (!/^\d+$/.test(pid) || Number(pid) === process.pid) continue
+    const cmd = await readFile(`/proc/${pid}/cmdline`, 'utf8').catch(() => '')
+    if (cmd.includes(profile)) pids.push(Number(pid))
+  }
+  for (const sig of ['SIGTERM', 'SIGKILL']) {
+    for (const pid of pids) {
+      try {
+        process.kill(pid, sig)
+      } catch {
+        // already exited
+      }
+    }
+    await sleep(1500)
   }
 }
 
@@ -307,6 +379,110 @@ if (COMPARE) {
   await mkdir(OUT_DIR, { recursive: true })
   const file = join(OUT_DIR, args.name || `browser-comparison-runs-${new Date().toISOString().slice(0, 10)}.json`)
   await writeFile(file, JSON.stringify({ format: 'fingerprint-lab-runs', version: 2, exportedAt: new Date().toISOString(), runs: saved }, null, 2))
+  console.log(`\nWrote ${file}`)
+  process.exit(0)
+}
+
+const CROSSSITE_EXPRESSION = `(async () => {
+  const { probeRendering } = await import('/src/lib/probes/rendering.js')
+  const { probeHardware } = await import('/src/lib/probes/hardware.js')
+  const { buildCorrelationFingerprint } = await import('/src/lib/fingerprint.js')
+  const r = await probeRendering()
+  const h = await probeHardware()
+  const corr = await buildCorrelationFingerprint({ rendering: { data: r }, hardware: { data: h } })
+  const val = (v) => (v && v.unavailable ? 'UNAVAILABLE' : v)
+  return JSON.stringify({
+    site: location.origin,
+    userAgent: navigator.userAgent,
+    fingerprint: corr.fingerprint,
+    components: corr.components,
+    verdicts: { canvas: r.canvas.verdict || r.canvas.error || r.canvas.reason, webglImage: r.webgl.image?.verdict, audio: r.audio.verdict || r.audio.reason },
+    values: { cores: val(h.hardware.hardwareConcurrency), memory: val(h.hardware.deviceMemory), fonts: h.fonts.detected.length + '/' + h.fonts.tested, dpr: h.screen.devicePixelRatio, screen: h.screen.width + 'x' + h.screen.height, renderer: r.webgl.supported ? val(r.webgl.identity.unmaskedRenderer) : 'no webgl' },
+  })
+})()`
+
+const BRAVE_QA_EXPRESSION = `(async () => {
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+  const read = () => {
+    const out = {}
+    for (const tr of document.querySelectorAll('table tr')) {
+      const cells = [...tr.children].map((c) => c.textContent.trim())
+      if (cells.length >= 5 && cells[0] && !/^Feature$/.test(cells[0])) out[cells[0]] = cells[4]
+    }
+    return out
+  }
+  // The page computes nothing until its Start button is pressed.
+  for (let i = 0; i < 40 && !(document.getElementById('start') && !document.getElementById('start').disabled); i++) await sleep(250)
+  document.getElementById('start').click()
+  for (let i = 0; i < 120 && document.getElementById('start').textContent.trim() !== 'Finished'; i++) await sleep(250)
+  await sleep(1000)
+  const v = read()
+  return JSON.stringify({ site: location.href, userAgent: navigator.userAgent, thisPage: v })
+})()`
+
+if (BRAVE_QA) {
+  const sessions = []
+  for (let i = 1; i <= RUNS; i++) {
+    const profile = await mkdtemp(join(tmpdir(), 'fplab-profile-'))
+    try {
+      const [res] = await withSessionLimit(profile, () => runChromium({ bin: 'brave-browser' }, profile, BRAVE_QA_EXPRESSION, BRAVE_QA_URLS))
+      sessions.push(res)
+      console.log(`- Brave session ${i}: ${Object.keys(res.thisPage).length} rows read`)
+    } catch (e) {
+      sessions.push({ error: String(e.message || e) })
+      console.log(`- Brave session ${i}: FAILED ${e.message || e}`)
+    } finally {
+      await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 })
+    }
+  }
+  const ok = sessions.filter((x) => x.thisPage)
+  const features = [...new Set(ok.flatMap((x) => Object.keys(x.thisPage)))]
+  const acrossSessions = Object.fromEntries(features.map((f) => [f, { values: ok.map((x) => x.thisPage[f]), same: ok.length >= 2 ? new Set(ok.map((x) => x.thisPage[f])).size === 1 : null }]))
+  await mkdir(OUT_DIR, { recursive: true })
+  const file = join(OUT_DIR, args.name || `brave-qa-page-${new Date().toISOString().slice(0, 10)}.json`)
+  await writeFile(file, JSON.stringify({ date: new Date().toISOString(), mode: HEADFUL ? 'visible windows' : 'headless', page: BRAVE_QA_URLS[0], sessions: ok.length, acrossSessions, raw: sessions }, null, 2))
+  console.log(`\nWrote ${file}`)
+  process.exit(0)
+}
+
+if (CROSSSITE) {
+  const configs = COMPARE_CONFIGS.filter((c) => commandExists(c.bin) && (!ONLY || c.name.toLowerCase().includes(ONLY)))
+  const results = []
+  for (const cfg of configs) {
+    const sessions = []
+    for (let i = 1; i <= RUNS; i++) {
+      const profile = await mkdtemp(join(tmpdir(), 'fplab-profile-'))
+      try {
+        const p = port++
+        const perSite = await withSessionLimit(profile, () => (cfg.engine === 'firefox' ? runFirefox(cfg, profile, p, CROSSSITE_EXPRESSION, SITE_URLS) : runChromium(cfg, profile, CROSSSITE_EXPRESSION, SITE_URLS)))
+        sessions.push(perSite)
+        console.log(`- ${cfg.name} session ${i}: ${perSite.map((x) => x.site + ' ' + x.fingerprint.slice(0, 10)).join(' | ')}`)
+      } catch (e) {
+        sessions.push({ error: String(e.message || e) })
+        console.log(`- ${cfg.name} session ${i}: FAILED ${e.message || e}`)
+      } finally {
+        await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 })
+      }
+    }
+    // For every component: is it identical across sites (same session) and across sessions (same site)?
+    const ok = sessions.filter((x) => Array.isArray(x))
+    const keys = [...new Set(ok.flatMap((sess) => sess.flatMap((m) => Object.keys(m.components))))]
+    const same = (vals) => (vals.length >= 2 && vals.every((v) => v !== undefined) ? new Set(vals).size === 1 : null)
+    const components = Object.fromEntries(
+      keys.map((k) => [
+        k,
+        {
+          sameAcrossSites: ok.map((sess) => same(sess.map((m) => m.components[k]))),
+          sameAcrossSessions: SITE_URLS.map((_, si) => same(ok.map((sess) => sess[si]?.components[k]))),
+          sameEverywhere: same(ok.flatMap((sess) => sess.map((m) => m.components[k]))),
+        },
+      ]),
+    )
+    results.push({ config: cfg.name, sessions, components, fullFingerprintSameEverywhere: same(ok.flatMap((sess) => sess.map((m) => m.fingerprint))) })
+  }
+  await mkdir(OUT_DIR, { recursive: true })
+  const file = join(OUT_DIR, args.name || `cross-site-linkability-${new Date().toISOString().slice(0, 10)}.json`)
+  await writeFile(file, JSON.stringify({ date: new Date().toISOString(), mode: HEADFUL ? 'visible windows' : 'headless', sites: SITE_URLS, sessionsPerConfig: RUNS, results }, null, 2))
   console.log(`\nWrote ${file}`)
   process.exit(0)
 }
