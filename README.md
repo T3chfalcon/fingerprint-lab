@@ -1,6 +1,26 @@
 # Fingerprint Lab
 
-An open-source browser privacy research platform. It runs real tracking techniques against your own browser, shows what they recover, explains each technique in plain language, and (in later milestones) lets you test whether your privacy protections actually work.
+[![Checks](https://github.com/T3chfalcon/fingerprint-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/T3chfalcon/fingerprint-lab/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**See what your browser gives away without cookies, and test whether your privacy protections actually work.**
+
+Fingerprint Lab is an open-source research instrument. It runs real tracking techniques (HSTS supercookies, cache timing, WebRTC and DNS leaks, canvas/WebGL/audio fingerprinting, hardware hints) against your own browser, explains each one in plain language, and measures the result. No mock data, no third-party scripts, nothing sent anywhere without your consent.
+
+![Defence Lab comparison: Firefox before and after resistFingerprinting](docs/screenshots/milestone-4/02-comparison-summary.jpg)
+
+**Try it in one command** (then open http://localhost:8000):
+
+```bash
+docker compose up --build
+```
+
+What you can do with it:
+
+- **Experiments:** five techniques, each explained before it runs, with every result labelled as browser-measured, server-observed, simulated or inferred.
+- **Defence Lab:** save a run, change one setting (resistFingerprinting, Brave Shields, a VPN, a private window…), run again, and see what was blocked, what changed, whether the two runs are still linkable, and whether the protection itself is visible. Control runs separate real effects from noise.
+- **Browser Comparison:** compare runs from different browsers, with fairness checks that separate engine and environment differences from real protection.
+- **Research Reports:** PDF and JSON reports built only from your own runs, with identifying values left out by default.
 
 Every value is computed live in your browser or observed by the lab's own server. Nothing is mocked. Nothing goes to a third party unless you switch it on: the WebRTC STUN request is off by default, and the cookieless re-identification check only runs after you tick a consent box. See [PRIVACY.md](PRIVACY.md).
 
