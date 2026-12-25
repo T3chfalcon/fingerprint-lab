@@ -23,6 +23,8 @@ Other modes:
 | `--defence yes` | Before/control/after runs through the Defence Lab page (Firefox default vs resistFingerprinting). |
 | `--crosssite yes` | In each session, measures on two different sites (`localhost` and `127.0.0.1` by default, `--sites a,b` to change) and records which stable-fingerprint parts stay identical across sites and across sessions. |
 | `--brave-qa yes` | Runs Brave’s own farbling QA page (dev-pages.brave.software) in fresh Brave sessions and records its values, to compare the lab with Brave’s own test. |
+| `--window maximized\|normal` | With `--headful yes`: start Chromium-family browsers maximized or in a 1000×700 window (screen-related values can depend on window state). |
+| `--reuse-profile yes` | With `--brave-qa yes`: close and relaunch the same profile each session instead of a new profile. |
 | `--report yes --from f.json --pdf out.pdf` | Prints a Research Report to PDF through the page. |
 
 Sessions that stall are stopped after 2 minutes and recorded as failed.

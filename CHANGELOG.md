@@ -4,7 +4,7 @@
 
 ### Added
 - GitHub Actions checks (backend tests, frontend tests, lint, build, Docker image) and a clearer README introduction.
-- Validation script: visible-window mode (`--headful yes`), cross-site linkability mode (`--crosssite yes`), Brave QA page mode (`--brave-qa yes`), the Firefox fingerprintingProtection configuration in comparison runs, and a 2-minute limit per session with clean-up of stalled browsers.
+- Validation script: visible-window mode (`--headful yes`), cross-site linkability mode (`--crosssite yes`), Brave QA page mode (`--brave-qa yes`), window-state and profile-relaunch options (`--window`, `--reuse-profile`), the Firefox fingerprintingProtection configuration in comparison runs, and a 2-minute limit per session with clean-up of stalled browsers.
 - `scripts/redact-timezone.mjs`: removes the machine’s timezone from observation files and recomputes its stored hash.
 
 ## Milestone 7 — Security and Release (2026-12-25)

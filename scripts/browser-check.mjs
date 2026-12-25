@@ -51,7 +51,10 @@ const COMPARE = args.compare === 'yes'
 // --headful yes: visible browser windows on the real display instead of headless mode.
 const HEADFUL = args.headful === 'yes'
 const DEVICE_LABEL = HEADFUL ? 'test machine (visible window)' : 'test machine (headless)'
-const CHROMIUM_MODE = HEADFUL ? ['--new-window'] : ['--headless=new']
+// --window maximized|normal (visible mode only): window state, which can affect screen-related values.
+const WINDOW = args.window || null
+const WINDOW_FLAGS = { maximized: ['--start-maximized'], normal: ['--window-size=1000,700', '--window-position=40,40'] }
+const CHROMIUM_MODE = HEADFUL ? ['--new-window', ...(WINDOW_FLAGS[WINDOW] || [])] : ['--headless=new']
 const FIREFOX_MODE = HEADFUL ? [] : ['--headless']
 // --report yes: import a runs file into the Research Reports page in headless Brave,
 // generate a browser-comparison report through the page, and print it with the
@@ -226,6 +229,8 @@ async function waitFor(fn, timeoutMs, what) {
 
 /** With `urls`, the expression runs on each URL in turn in the same browser session and an array is returned. */
 async function runChromium(cfg, profile, expression = PROBE_EXPRESSION, urls = null) {
+  // A relaunched profile still holds the previous session's port file; remove it so we wait for the new one.
+  await rm(join(profile, 'DevToolsActivePort'), { force: true })
   const proc = spawn(cfg.bin, [...CHROMIUM_MODE, '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore', detached: true })
   try {
     const portFile = join(profile, 'DevToolsActivePort')
@@ -417,13 +422,27 @@ const BRAVE_QA_EXPRESSION = `(async () => {
   for (let i = 0; i < 120 && document.getElementById('start').textContent.trim() !== 'Finished'; i++) await sleep(250)
   await sleep(1000)
   const v = read()
-  return JSON.stringify({ site: location.href, userAgent: navigator.userAgent, thisPage: v })
+  // Context for interpreting the hashes: what this page itself sees.
+  let renderer = null
+  try {
+    const gl = document.createElement('canvas').getContext('webgl')
+    const ext = gl.getExtension('WEBGL_debug_renderer_info')
+    renderer = gl.getParameter(ext.UNMASKED_VENDOR_WEBGL) + ' ~ ' + gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)
+  } catch (e) {
+    renderer = 'error: ' + e.message
+  }
+  const context = { screen: screen.width + 'x' + screen.height, available: screen.availWidth + 'x' + screen.availHeight, outer: outerWidth + 'x' + outerHeight, inner: innerWidth + 'x' + innerHeight, dpr: devicePixelRatio, renderer }
+  return JSON.stringify({ site: location.href, userAgent: navigator.userAgent, thisPage: v, context })
 })()`
 
 if (BRAVE_QA) {
+  // --reuse-profile yes: relaunch the same profile each session (the QA page's own
+  // "close and relaunch the browser" instruction) instead of a new profile each time.
+  const REUSE = args['reuse-profile'] === 'yes'
+  const shared = REUSE ? await mkdtemp(join(tmpdir(), 'fplab-profile-')) : null
   const sessions = []
   for (let i = 1; i <= RUNS; i++) {
-    const profile = await mkdtemp(join(tmpdir(), 'fplab-profile-'))
+    const profile = shared || (await mkdtemp(join(tmpdir(), 'fplab-profile-')))
     try {
       const [res] = await withSessionLimit(profile, () => runChromium({ bin: 'brave-browser' }, profile, BRAVE_QA_EXPRESSION, BRAVE_QA_URLS))
       sessions.push(res)
@@ -432,15 +451,16 @@ if (BRAVE_QA) {
       sessions.push({ error: String(e.message || e) })
       console.log(`- Brave session ${i}: FAILED ${e.message || e}`)
     } finally {
-      await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 })
+      if (!shared) await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 })
     }
   }
+  if (shared) await rm(shared, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 })
   const ok = sessions.filter((x) => x.thisPage)
   const features = [...new Set(ok.flatMap((x) => Object.keys(x.thisPage)))]
   const acrossSessions = Object.fromEntries(features.map((f) => [f, { values: ok.map((x) => x.thisPage[f]), same: ok.length >= 2 ? new Set(ok.map((x) => x.thisPage[f])).size === 1 : null }]))
   await mkdir(OUT_DIR, { recursive: true })
   const file = join(OUT_DIR, args.name || `brave-qa-page-${new Date().toISOString().slice(0, 10)}.json`)
-  await writeFile(file, JSON.stringify({ date: new Date().toISOString(), mode: HEADFUL ? 'visible windows' : 'headless', page: BRAVE_QA_URLS[0], sessions: ok.length, acrossSessions, raw: sessions }, null, 2))
+  await writeFile(file, JSON.stringify({ date: new Date().toISOString(), mode: HEADFUL ? 'visible windows' : 'headless', window: WINDOW || 'default', profile: REUSE ? 'same profile relaunched' : 'new profile each session', page: BRAVE_QA_URLS[0], sessions: ok.length, acrossSessions, raw: sessions }, null, 2))
   console.log(`\nWrote ${file}`)
   process.exit(0)
 }
